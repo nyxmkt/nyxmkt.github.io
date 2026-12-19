@@ -8,7 +8,7 @@
   <style>
     body{font-family:system-ui,-apple-system,sans-serif;max-width:840px;margin:40px auto;padding:0 20px;line-height:1.65;color:#111}
     h1,h2{line-height:1.25} a{color:#0b57d0} .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:16px 0}
-    .card{border:1px solid #e5e7eb;border-radius:10px;padding:14px} .muted{color:#555;font-size:.92rem}
+    .card a[aria-label]{display:inline-block;padding:4px 3px} .card{border:1px solid #e5e7eb;border-radius:10px;padding:14px} .muted{color:#555;font-size:.92rem}
   </style>
 </head>
 <body>
@@ -23,24 +23,27 @@
     <li><a href="https://github.com/nyxmkt/awesome-aceleracionismo-ptbr"><strong>Awesome Aceleracionismo PT-BR (GitHub)</strong></a> — fontes primárias e pesquisa acadêmica em português.</li>
   </ul>
 
-  <h2>Rede Editorial de Portais (17 domínios)</h2>
+  <h2>Rede editorial da NYX</h2>
+  <p><a href="rede-nyx.opml" type="text/x-opml" download><strong>Baixar os 17 feeds em OPML</strong></a></p>
+  <p class="muted">Para receber as novas matérias, importe o arquivo no seu leitor de RSS. As fontes estão organizadas por região e assunto. Se quiser acompanhar um só portal, copie o endereço do RSS ao lado dele.</p>
   <div class="grid">
-    <div class="card"><strong><a href="https://soubrasilia.com/">SouBrasília</a></strong><div class="muted">Notícias, serviços públicos e utilidades do DF</div></div>
-    <div class="card"><strong><a href="https://brasiliaindica.com/">Brasília Indica</a></strong><div class="muted">Gastronomia, eventos e roteiros em Brasília</div></div>
-    <div class="card"><strong><a href="https://qualaboaembrasilia.com.br/">Qual a Boa em Brasília</a></strong><div class="muted">Agenda cultural, bares e lazer no DF</div></div>
-    <div class="card"><strong><a href="https://guiabsb.digital/">Guia BSB</a></strong><div class="muted">Utilidades, eventos, cinema e guias locais</div></div>
-    <div class="card"><strong><a href="https://capitalgamer.com.br/">Capital Gamer</a></strong><div class="muted">Games, guias de hardware e notícias</div></div>
-    <div class="card"><strong><a href="https://lagocorumba.com/">Lago Corumbá</a></strong><div class="muted">Guia completo do Lago Corumbá IV (GO)</div></div>
-    <div class="card"><strong><a href="https://tvparque.com/">TV Parque</a></strong><div class="muted">Guia do Parque da Cidade e parques do DF</div></div>
-    <div class="card"><strong><a href="https://distritonews.com/">Distrito News</a></strong><div class="muted">Política, segurança e cidades do DF</div></div>
-    <div class="card"><strong><a href="https://daquidebrasilia.com.br/">Daqui de Brasília</a></strong><div class="muted">Cultura, gastronomia e lazer brasiliense</div></div>
-    <div class="card"><strong><a href="https://resenhando.org/">Resenhando</a></strong><div class="muted">Análises explicativas de economia e atualidades</div></div>
-    <div class="card"><strong><a href="https://radaraguasclaras.com.br/">Radar Águas Claras</a></strong><div class="muted">Notícias e serviços hiperlocais de Águas Claras</div></div>
-    <div class="card"><strong><a href="https://focogoiania.com/">Foco Goiânia</a></strong><div class="muted">Notícias e serviços de Goiânia e Goiás</div></div>
-    <div class="card"><strong><a href="https://vixnews.com/">Vix News</a></strong><div class="muted">Notícias e serviços de Vitória e ES</div></div>
-    <div class="card"><strong><a href="https://zonasulonline.com.br/">Zona Sul Online</a></strong><div class="muted">Guia da Zona Sul de Porto Alegre (RS)</div></div>
-    <div class="card"><strong><a href="https://uberlandia.net/">Uberlândia.net</a></strong><div class="muted">Notícias, vagas e serviços de Uberlândia (MG)</div></div>
-    <div class="card"><strong><a href="https://aceleracionismo.org/">Aceleracionismo</a></strong><div class="muted">Filosofia da técnica, e/acc e IA para empresas</div></div>
+    <div class="card"><strong><a href="https://soubrasilia.com/">SouBrasília</a></strong> · <a class="muted" aria-label="RSS de SouBrasília" href="https://soubrasilia.com/feed/">RSS</a><div class="muted">Notícias, serviços públicos e utilidades do DF</div></div>
+    <div class="card"><strong><a href="https://brasiliaindica.com/">Brasília Indica</a></strong> · <a class="muted" aria-label="RSS de Brasília Indica" href="https://brasiliaindica.com/feed.xml">RSS</a><div class="muted">Gastronomia, eventos e roteiros em Brasília</div></div>
+    <div class="card"><strong><a href="https://qualaboaembrasilia.com.br/">Qual a Boa em Brasília</a></strong> · <a class="muted" aria-label="RSS de Qual a Boa em Brasília" href="https://qualaboaembrasilia.com.br/feed.xml">RSS</a><div class="muted">Agenda cultural, bares e lazer no DF</div></div>
+    <div class="card"><strong><a href="https://guiabsb.digital/">Guia BSB</a></strong> · <a class="muted" aria-label="RSS de Guia BSB" href="https://guiabsb.digital/feed.xml">RSS</a><div class="muted">Utilidades, eventos, cinema e guias locais</div></div>
+    <div class="card"><strong><a href="https://capitalgamer.com.br/">Capital Gamer</a></strong> · <a class="muted" aria-label="RSS de Capital Gamer" href="https://capitalgamer.com.br/feed/">RSS</a><div class="muted">Games, guias de hardware e notícias</div></div>
+    <div class="card"><strong><a href="https://lagocorumba.com/">Lago Corumbá</a></strong> · <a class="muted" aria-label="RSS de Lago Corumbá" href="https://lagocorumba.com/feed.xml">RSS</a><div class="muted">Guia completo do Lago Corumbá IV (GO)</div></div>
+    <div class="card"><strong><a href="https://tvparque.com/">TV Parque</a></strong> · <a class="muted" aria-label="RSS de TV Parque" href="https://tvparque.com/feed.xml">RSS</a><div class="muted">Guia do Parque da Cidade e parques do DF</div></div>
+    <div class="card"><strong><a href="https://distritonews.com/">Distrito News</a></strong> · <a class="muted" aria-label="RSS de Distrito News" href="https://distritonews.com/feed.xml">RSS</a><div class="muted">Política, segurança e cidades do DF</div></div>
+    <div class="card"><strong><a href="https://daquidebrasilia.com.br/">Daqui de Brasília</a></strong> · <a class="muted" aria-label="RSS de Daqui de Brasília" href="https://daquidebrasilia.com.br/feed.xml">RSS</a><div class="muted">Cultura, gastronomia e lazer brasiliense</div></div>
+    <div class="card"><strong><a href="https://resenhando.org/">Resenhando</a></strong> · <a class="muted" aria-label="RSS de Resenhando" href="https://resenhando.org/feed.xml">RSS</a><div class="muted">Análises explicativas de economia e atualidades</div></div>
+    <div class="card"><strong><a href="https://radaraguasclaras.com.br/">Radar Águas Claras</a></strong> · <a class="muted" aria-label="RSS de Radar Águas Claras" href="https://radaraguasclaras.com.br/feed">RSS</a><div class="muted">Notícias e serviços hiperlocais de Águas Claras</div></div>
+    <div class="card"><strong><a href="https://focogoiania.com/">Foco Goiânia</a></strong> · <a class="muted" aria-label="RSS de Foco Goiânia" href="https://focogoiania.com/feed.xml">RSS</a><div class="muted">Notícias e serviços de Goiânia e Goiás</div></div>
+    <div class="card"><strong><a href="https://vixnews.com/">Vix News</a></strong> · <a class="muted" aria-label="RSS de Vix News" href="https://vixnews.com/feed.xml">RSS</a><div class="muted">Notícias e serviços de Vitória e ES</div></div>
+    <div class="card"><strong><a href="https://zonasulonline.com.br/">Zona Sul Online</a></strong> · <a class="muted" aria-label="RSS de Zona Sul Online" href="https://zonasulonline.com.br/feed.xml">RSS</a><div class="muted">Guia da Zona Sul de Porto Alegre (RS)</div></div>
+    <div class="card"><strong><a href="https://uberlandia.net/">Uberlândia.net</a></strong> · <a class="muted" aria-label="RSS de Uberlândia.net" href="https://uberlandia.net/feed.xml">RSS</a><div class="muted">Notícias, vagas e serviços de Uberlândia (MG)</div></div>
+    <div class="card"><strong><a href="https://aceleracionismo.org/">Aceleracionismo</a></strong> · <a class="muted" aria-label="RSS de Aceleracionismo" href="https://aceleracionismo.org/blog/feed.xml">RSS</a><div class="muted">Filosofia da técnica, e/acc e IA para empresas</div></div>
+    <div class="card"><strong><a href="https://nyxmarketing.com.br/blog/">Blog da NYX Marketing</a></strong> · <a class="muted" aria-label="RSS de NYX Marketing" href="https://nyxmarketing.com.br/feed.xml">RSS</a><div class="muted">Guias de marketing digital, comunicação e busca local</div></div>
   </div>
   <p class="muted">Centro Empresarial Parque Brasília, SIG Quadra 1, Lotes 985/1055, Sala 6 (térreo), Brasília - DF, CEP 70610-410 · <a href="https://nyxmarketing.com.br/contato/">Contato</a></p>
 </body>

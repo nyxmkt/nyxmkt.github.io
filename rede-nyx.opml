@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>Rede NYX — 17 fontes em português</title>
+    <ownerName>NYX Marketing</ownerName>
+  </head>
+  <body>
+    <outline text="Brasília e Distrito Federal" title="Brasília e Distrito Federal">
+      <outline text="SouBrasília" title="SouBrasília" type="rss" xmlUrl="https://soubrasilia.com/feed/" htmlUrl="https://soubrasilia.com/"/>
+      <outline text="Distrito News" title="Distrito News" type="rss" xmlUrl="https://distritonews.com/feed.xml" htmlUrl="https://distritonews.com"/>
+      <outline text="Daqui de Brasília" title="Daqui de Brasília" type="rss" xmlUrl="https://daquidebrasilia.com.br/feed.xml" htmlUrl="https://daquidebrasilia.com.br"/>
+      <outline text="Radar Águas Claras" title="Radar Águas Claras" type="rss" xmlUrl="https://radaraguasclaras.com.br/feed" htmlUrl="https://radaraguasclaras.com.br/"/>
+      <outline text="Brasília Indica" title="Brasília Indica" type="rss" xmlUrl="https://brasiliaindica.com/feed.xml" htmlUrl="https://brasiliaindica.com"/>
+      <outline text="Qual a Boa em Brasília" title="Qual a Boa em Brasília" type="rss" xmlUrl="https://qualaboaembrasilia.com.br/feed.xml" htmlUrl="https://qualaboaembrasilia.com.br/"/>
+      <outline text="Guia BSB" title="Guia BSB" type="rss" xmlUrl="https://guiabsb.digital/feed.xml" htmlUrl="https://guiabsb.digital/"/>
+      <outline text="TV Parque" title="TV Parque" type="rss" xmlUrl="https://tvparque.com/feed.xml" htmlUrl="https://tvparque.com/"/>
+    </outline>
+    <outline text="Goiás e Lago Corumbá IV" title="Goiás e Lago Corumbá IV">
+      <outline text="Foco Goiânia" title="Foco Goiânia" type="rss" xmlUrl="https://focogoiania.com/feed.xml" htmlUrl="https://focogoiania.com/"/>
+      <outline text="Lago Corumbá" title="Lago Corumbá" type="rss" xmlUrl="https://lagocorumba.com/feed.xml" htmlUrl="https://lagocorumba.com/"/>
+    </outline>
+    <outline text="Minas Gerais, Espírito Santo e Rio Grande do Sul" title="Minas Gerais, Espírito Santo e Rio Grande do Sul">
+      <outline text="Uberlândia.net" title="Uberlândia.net" type="rss" xmlUrl="https://uberlandia.net/feed.xml" htmlUrl="https://uberlandia.net/"/>
+      <outline text="Vix News" title="Vix News" type="rss" xmlUrl="https://vixnews.com/feed.xml" htmlUrl="https://vixnews.com/"/>
+      <outline text="Zona Sul Online" title="Zona Sul Online" type="rss" xmlUrl="https://zonasulonline.com.br/feed.xml" htmlUrl="https://zonasulonline.com.br/"/>
+    </outline>
+    <outline text="Brasil, jogos e tecnologia" title="Brasil, jogos e tecnologia">
+      <outline text="Resenhando" title="Resenhando" type="rss" xmlUrl="https://resenhando.org/feed.xml" htmlUrl="https://resenhando.org"/>
+      <outline text="Capital Gamer" title="Capital Gamer" type="rss" xmlUrl="https://capitalgamer.com.br/feed/" htmlUrl="https://capitalgamer.com.br/"/>
+      <outline text="Aceleracionismo" title="Aceleracionismo" type="rss" xmlUrl="https://aceleracionismo.org/blog/feed.xml" htmlUrl="https://aceleracionismo.org/blog/"/>
+    </outline>
+    <outline text="Marketing e comunicação" title="Marketing e comunicação">
+      <outline text="NYX Marketing" title="NYX Marketing" type="rss" xmlUrl="https://nyxmarketing.com.br/feed.xml" htmlUrl="https://nyxmarketing.com.br/blog/"/>
+    </outline>
+  </body>
+</opml>
