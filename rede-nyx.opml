@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <opml version="2.0">
   <head>
-    <title>Rede NYX — 17 fontes em português</title>
+    <title>Rede NYX — 18 fontes em português</title>
     <ownerName>NYX Marketing</ownerName>
   </head>
   <body>
@@ -14,6 +14,7 @@
       <outline text="Qual a Boa em Brasília" title="Qual a Boa em Brasília" type="rss" xmlUrl="https://qualaboaembrasilia.com.br/feed.xml" htmlUrl="https://qualaboaembrasilia.com.br/"/>
       <outline text="Guia BSB" title="Guia BSB" type="rss" xmlUrl="https://guiabsb.digital/feed.xml" htmlUrl="https://guiabsb.digital/"/>
       <outline text="TV Parque" title="TV Parque" type="rss" xmlUrl="https://tvparque.com/feed.xml" htmlUrl="https://tvparque.com/"/>
+      <outline text="Gastronomia BSB" title="Gastronomia BSB" type="rss" xmlUrl="https://gastronomiabsb.com.br/feed.xml" htmlUrl="https://gastronomiabsb.com.br/"/>
     </outline>
     <outline text="Goiás e Lago Corumbá IV" title="Goiás e Lago Corumbá IV">
       <outline text="Foco Goiânia" title="Foco Goiânia" type="rss" xmlUrl="https://focogoiania.com/feed.xml" htmlUrl="https://focogoiania.com/"/>
